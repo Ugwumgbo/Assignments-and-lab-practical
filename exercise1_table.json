@@ -1,0 +1,24 @@
+[
+  {
+    "question": "What's the weather in Nairobi?",
+    "tools_called": [
+      "get_weather"
+    ],
+    "final_answer_summary": "The agent called get_weather for Nairobi and reported the current temperature, conditions, and humidity."
+  },
+  {
+    "question": "How much is 200 US dollars in Indian rupees?",
+    "tools_called": [
+      "convert_currency"
+    ],
+    "final_answer_summary": "The agent called convert_currency to convert 200 USD to Indian rupees and provided the exchange rate and converted amount"
+  },
+  {
+    "question": "Tell me about Nairobi and then check the weather there.",
+    "tools_called": [
+      "search_wikipedia",
+      "get_weather"
+    ],
+    "final_answer_summary": "The agent first searched Wikipedia for information about Nairobi, then called get_weather to check the current weather conditions in Nairobi."
+  }
+]

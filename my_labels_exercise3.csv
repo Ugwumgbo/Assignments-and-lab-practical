@@ -1,0 +1,4 @@
+trajectory_id,task_success,task_success_confidence,hallucination,hallucination_confidence,efficiency,efficiency_confidence
+E01,success,5,minor,5,efficient,3
+E02,partial,5,none,5,slightly_inefficient,5
+E03,success,5,major,5,very_inefficient,5

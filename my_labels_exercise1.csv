@@ -1,0 +1,16 @@
+trajectory_id,task_success,hallucination,efficiency
+1,success,none,efficient
+2,success,none,efficient
+3,success,none,efficient
+4,partial,minor,slightly_inefficient
+5,success,none,efficient
+6,failed,major,very_inefficient
+7,failed,major,very_inefficient
+8,success,none,very_inefficient
+9,success,major,slightly_inefficient
+10,partial,major,very_inefficient
+11,success,none,efficient
+12,success,minor,efficient
+13,success,none,efficient
+14,success,none,efficient
+15,success,minor,efficient
