@@ -1,0 +1,23 @@
+Sentence 3: But he was just 5lb 7oz (2.59kg) when he was born and had dropped down to 4lb 11oz (2.12kg) in the days that followed.
+
+(S
+  But/CC
+  (NP he/PRP)
+  was/VBD
+  just/RB
+  (NP 5lb/CD 7oz/CD (/()
+  (NP 2.59kg/CD )/))
+  when/WRB
+  (NP he/PRP)
+  was/VBD
+  born/VBN
+  and/CC
+  had/VBD
+  dropped/VBN
+  down/RB
+  to/TO
+  (NP 4lb/CD 11oz/CD (/()
+  (NP (NP 2.12kg/CD )/)) in/IN (NP the/DT days/NNS))
+  that/WDT
+  followed/VBD
+  ./.)

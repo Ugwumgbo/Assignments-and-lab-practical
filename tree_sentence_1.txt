@@ -1,0 +1,17 @@
+Sentence 1: In recent years, climate policy in the US has swung wildly depending on who is occupying the White House.
+
+(S
+  In/IN
+  (NP recent/JJ years/NNS)
+  ,/,
+  (NP (NP climate/NN policy/NN) in/IN (NP the/DT US/NNP))
+  has/VBZ
+  swung/VBN
+  wildly/RB
+  depending/VBG
+  on/IN
+  who/WP
+  is/VBZ
+  occupying/VBG
+  (NP the/DT White/NNP House/NNP)
+  ./.)

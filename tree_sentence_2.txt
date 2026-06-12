@@ -1,0 +1,20 @@
+Sentence 2: Details of the case against Murrell, the estranged husband of former first minister Nicola Sturgeon, are contained in a copy of an indictment seen by BBC News.
+
+(S
+  (NP (NP Details/NNS) of/IN (NP the/DT case/NN))
+  against/IN
+  (NP Murrell/NNP)
+  ,/,
+  (NP
+    (NP the/DT estranged/JJ husband/NN)
+    of/IN
+    (NP former/JJ first/JJ minister/NN Nicola/NNP Sturgeon/NNP))
+  ,/,
+  are/VBP
+  contained/VBN
+  in/IN
+  (NP (NP a/DT copy/NN) of/IN (NP an/DT indictment/NN))
+  seen/VBN
+  by/IN
+  (NP BBC/NNP News/NNP)
+  ./.)
